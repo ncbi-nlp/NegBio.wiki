@@ -1,9 +1,6 @@
-Welcome to the NegBio wiki!
-
 **1. TypeError: convert_trees() got an unexpected keyword argument 'add_lemmas'**
 
 Please install `JPype1`. Stanford CoreNLP lemmatizer is only supported for the jpype backend.
-
 
 **2. jpype fails when using NegBio in flask**
 
