@@ -1,3 +1,8 @@
-**TypeError: convert_trees() got an unexpected keyword argument 'add_lemmas'**
+**1. TypeError: convert_trees() got an unexpected keyword argument 'add_lemmas'**
 
 Please install `JPype1`. Stanford CoreNLP lemmatizer is only supported for the jpype backend.
+
+
+**2. Wrap NegBio in a flask app**
+
+If JPype fails within the Stanford Dependencies python library when wrapped in a flask app, please modify the `JPypeBackend.py` file to attach the thread to the JVM. Here is the version provied by @staplet3:  [JPypeBackend.py.zip](https://github.com/ncbi-nlp/NegBio/files/2944001/JPypeBackend.py.zip).
